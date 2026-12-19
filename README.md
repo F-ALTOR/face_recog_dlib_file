@@ -1,6 +1,16 @@
-# dlib for Windows - prebuilt wheels
+<div align="center">
 
-Prebuilt `dlib` binaries for Python on Windows x64. These wheels allow installation without compiling from source.
+# 🧩 dlib for Windows - prebuilt wheels
+
+**Prebuilt dlib binaries for Python on Windows x64.**
+
+![Python](https://img.shields.io/badge/Python-3.7%20%7C%203.8-3776AB?style=flat-square&logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&logo=windows&logoColor=white)
+![dlib](https://img.shields.io/badge/dlib-19.19.0-4B8BBE?style=flat-square)
+
+</div>
+
+These wheels allow installation without compiling from source.
 
 | File | Python | Platform |
 |---|---|---|
