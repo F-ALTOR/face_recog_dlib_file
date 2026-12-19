@@ -1,4 +1,4 @@
-# dlib for Windows — prebuilt wheels
+# dlib for Windows - prebuilt wheels
 
 Prebuilt `dlib` binaries for Python on Windows x64. These wheels allow installation without compiling from source.
 
