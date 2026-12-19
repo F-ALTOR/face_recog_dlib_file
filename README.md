@@ -1,90 +1,72 @@
-# face_recog_dlib_file dlib instalation error
- ------------------------------
- python 3.7 &
- ubuntu 16.04
+<div align="center">
 
- ------------------------------
+# 🧩 dlib for Windows — prebuilt wheels
 
- *1)* Assign root permission and update ubuntu first
+**Skip the compile pain.** Ready-to-install `dlib` binaries for Python on Windows.
 
- sudo su
+![Python](https://img.shields.io/badge/Python-3.7%20%7C%203.8-3776AB?style=flat-square&logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&logo=windows&logoColor=white)
+![dlib](https://img.shields.io/badge/dlib-19.19.0-4B8BBE?style=flat-square)
 
- apt-get update
+</div>
 
+---
 
- *2)* Check your version & path for python & pip.
+## Why this repo?
 
- which python3
+Installing `dlib` the normal way (`pip install dlib`) often fails because it has
+to **compile from source** and needs CMake, a compiler and several system
+libraries. This repo ships **prebuilt wheels** so you can install `dlib` in
+seconds on Windows — no compiler required.
 
+## 📦 What's inside
 
+| File | Python | Platform |
+|---|---|---|
+| `dlib-19.19.0-cp37-cp37m-win_amd64.whl` | 3.7 | Windows x64 |
+| `dlib-19.19.0-cp38-cp38-win_amd64.whl` | 3.8 | Windows x64 |
 
- python3 -V
+## ⚡ Install (Windows)
 
+```bash
+# 1) Download the wheel matching your Python version, then:
+pip install dlib-19.19.0-cp38-cp38-win_amd64.whl
 
+# 2) Verify
+python -c "import dlib; print(dlib.__version__)"
+```
 
- which pip3
+## 🐧 Build from source (Ubuntu / Linux)
 
+Prefer to build it, or on Linux? Here's the setup that works:
 
+```bash
+# update & get root
+sudo su
+apt-get update
 
- pip3 -V
+# check your python / pip
+which python3 && python3 -V
+which pip3 && pip3 -V
 
+# install build tools
+pip3 install cmake
+apt-get install -y --fix-missing \
+    build-essential cmake gfortran git wget curl \
+    graphicsmagick libgraphicsmagick-dev libatlas-dev \
+    libavcodec-dev libavformat-dev libgtk2.0-dev libjpeg-dev \
+    liblapack-dev libswscale-dev pkg-config software-properties-common zip
+apt-get install -y python3-dev
 
- *3)*
+# install dlib
+pip3 install dlib
+```
 
- pip3 install cmake
+> **Note:** `dlib` powers many computer-vision projects (face recognition,
+> landmarks, etc.). These wheels are provided as-is.
 
+---
 
- *4)*
-
- apt-get install -y --fix-missing \
-
-     build-essential \
-
-     cmake \
-
-     gfortran \
-
-     git \
-
-     wget \
-
-     curl \
-
-     grapgicsmagick \
-
-     libgraphicsmagic-dev \
-
-     libatlas-dev \
-
-     libavcodec-dev \
-
-     libavformat-dev \
-
-     libgtk2.0-dev \
-
-     libjpeg-dev \
-
-     liblapack-dev \
-
-     libswscale-dev \
-
-     pkg-config \
-
-     software-properties-common \
-
-     zip
-
-
- *6)*
-
- apt-get install python3-dev
-
-
- *5)*
-
- pip3 install dlib
-
-
- ------------------------------
-
- ✅ Done
+<div align="center">
+<sub>Made with 🧩 by <a href="https://github.com/KRM1928">@KRM1928</a></sub>
+</div>
